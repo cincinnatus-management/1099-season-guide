@@ -5,28 +5,31 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>1099 Season 2027: the $2,000 threshold checker (FIRE is gone, IRIS is in)</title>
 <meta name="description" content="Free client-side checker: do you owe a 1099-NEC under the new $2,000 threshold, and when is it really due this filing season? Every figure linked to its live IRS source. Information only — not tax advice.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2333507a'/%3E%3Ctext x='8' y='12' font-size='11' font-family='Georgia,serif' fill='%23ffffff' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
 <style>
-  body{font-family:Georgia,'Times New Roman',serif;max-width:780px;margin:0 auto;padding:24px;line-height:1.6;color:#1a1a1a;background:#fafaf7}
+  body{font-family:Georgia,'Times New Roman',serif;max-width:74ch;margin:0 auto;padding:24px;line-height:1.6;color:#1a1a1a;background:#fafaf7;text-wrap:pretty}
+  h1,h2,h3{text-wrap:balance}
   h1{font-size:1.65em;line-height:1.25;margin-top:.4em}
   h2{font-size:1.22em;margin-top:1.9em;border-bottom:1px solid #ccc;padding-bottom:4px}
   h3{font-size:1.02em;margin-bottom:.3em}
   a{color:#33507a}
-  .card{border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:14px 0;background:#fff}
-  .quote{background:#f4f4ee;border-left:3px solid #b8b8a8;padding:8px 12px;margin:8px 0;font-size:.92em}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #33507a;outline-offset:2px}
+  .card{border:1px solid #ddd;border-radius:12px;padding:14px 18px;margin:14px 0;background:#fff}
+  .quote{background:#f4f4ee;padding:10px 14px;margin:10px 0;font-size:.92em}
   .asof{font-size:.82em;color:#555}
-  .disclaimer{border:2px solid #b8956a;background:#faf3e8;border-radius:8px;padding:12px 16px;font-size:.92em;margin:18px 0}
+  .disclaimer{border:2px solid #b8956a;background:#faf3e8;border-radius:12px;padding:12px 16px;font-size:.92em;margin:18px 0}
   table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95em;background:#fff}
   th,td{border:1px solid #ccc;padding:7px 10px;text-align:left;vertical-align:top}
   th{background:#eef2f7}
   .num{text-align:right;white-space:nowrap}
   /* checker */
-  #checker fieldset{border:1px solid #ccc;border-radius:8px;padding:12px 16px;margin:10px 0;background:#fff}
+  #checker fieldset{border:1px solid #ccc;border-radius:12px;padding:12px 16px;margin:10px 0;background:#fff}
   #checker legend{font-weight:bold;padding:0 6px}
   #checker label{display:block;margin:6px 0 2px}
   #checker input[type=number]{width:180px;padding:6px;font-size:1em}
   #checker select{padding:6px;font-size:1em}
   .radio-row{margin:4px 0}
-  #result{border:2px solid #33507a;border-radius:8px;padding:16px 18px;margin-top:14px;background:#f0f4fa;display:none}
+  #result{border:2px solid #33507a;border-radius:12px;padding:16px 18px;margin-top:14px;background:#f0f4fa;display:none}
   #result.ok{border-color:#2a5a34;background:#f0f7f0}
   #result.no{border-color:#8a4a3a;background:#faf0ec}
   #result h3{margin-top:0}
@@ -90,7 +93,7 @@
     <label for="total">Total information returns (all forms combined) you'll file for this year — corrected returns excluded</label>
     <input type="number" id="total" min="0" step="1" placeholder="e.g. 12">
   </fieldset>
-  <p><button id="go" style="font-size:1.05em;padding:8px 22px;cursor:pointer">Check</button></p>
+  <p><button id="go" style="font-size:1.05em;padding:8px 22px;cursor:pointer;background:#33507a;color:#fff;border:1px solid #2a4260;border-radius:10px">Check</button></p>
   <div id="result" aria-live="polite"></div>
   <p class="fine">Fine print on thresholds: the $2,000/$2,100 line applies to the payment types listed above (and backup-withholding triggering). Some Form 1099-MISC payment types keep their own lower lines — $10 for royalties, $600 for gross proceeds paid to an attorney in connection with legal services (reported in box 10, not box 1a) and for fish purchased for resale. Form 1099-K (payment cards / third-party networks) still uses the separate "more than $20,000 in payments AND more than 200 transactions" test. Sources: <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">Instructions for Forms 1099-MISC and 1099-NEC</a>, <a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">Pub. 1099</a>.</p>
 </div>
