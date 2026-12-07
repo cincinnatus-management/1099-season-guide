@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1099 Season 2027: the $2,000 threshold checker (FIRE is gone, IRIS is in)</title>
+<meta name="description" content="Free client-side checker: do you owe a 1099-NEC under the new $2,000 threshold, and when is it really due this filing season? Every figure linked to its live IRS source. Information only — not tax advice.">
+<style>
+  body{font-family:Georgia,'Times New Roman',serif;max-width:780px;margin:0 auto;padding:24px;line-height:1.6;color:#1a1a1a;background:#fafaf7}
+  h1{font-size:1.65em;line-height:1.25;margin-top:.4em}
+  h2{font-size:1.22em;margin-top:1.9em;border-bottom:1px solid #ccc;padding-bottom:4px}
+  h3{font-size:1.02em;margin-bottom:.3em}
+  a{color:#33507a}
+  .card{border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:14px 0;background:#fff}
+  .quote{background:#f4f4ee;border-left:3px solid #b8b8a8;padding:8px 12px;margin:8px 0;font-size:.92em}
+  .asof{font-size:.82em;color:#555}
+  .disclaimer{border:2px solid #b8956a;background:#faf3e8;border-radius:8px;padding:12px 16px;font-size:.92em;margin:18px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95em;background:#fff}
+  th,td{border:1px solid #ccc;padding:7px 10px;text-align:left;vertical-align:top}
+  th{background:#eef2f7}
+  .num{text-align:right;white-space:nowrap}
+  /* checker */
+  #checker fieldset{border:1px solid #ccc;border-radius:8px;padding:12px 16px;margin:10px 0;background:#fff}
+  #checker legend{font-weight:bold;padding:0 6px}
+  #checker label{display:block;margin:6px 0 2px}
+  #checker input[type=number]{width:180px;padding:6px;font-size:1em}
+  #checker select{padding:6px;font-size:1em}
+  .radio-row{margin:4px 0}
+  #result{border:2px solid #33507a;border-radius:8px;padding:16px 18px;margin-top:14px;background:#f0f4fa;display:none}
+  #result.ok{border-color:#2a5a34;background:#f0f7f0}
+  #result.no{border-color:#8a4a3a;background:#faf0ec}
+  #result h3{margin-top:0}
+  #result ul{margin:8px 0;padding-left:22px}
+  .fine{font-size:.85em;color:#555}
+  footer{margin-top:40px;font-size:.85em;color:#555;border-top:1px solid #ccc;padding-top:12px}
+  sup a{text-decoration:none;font-size:.75em}
+  code{background:#eee;padding:1px 5px;border-radius:4px;font-size:.9em}
+</style>
+</head>
+<body>
+<p class="asof">Free tool by Cincinnatus Management LLC · figures verified against live IRS.gov pages as of 2026-12-07 02:20 UTC</p>
+<h1>Two 1099 rules changed at once for the 2027 filing season. Check where you stand in 30 seconds.</h1>
+<p>If you pay contractors, the reporting threshold jumped from <strong>$600 to $2,000</strong> — and the government portal you may have filed through for years (<strong>FIRE</strong>) has been retired in favor of <strong>IRIS</strong>. Most firm owners have heard about one, not both. This page gives you a plain-English checker for the threshold question and a deadline sheet for the rest. Every number on it links straight to the IRS page it came from, so you can verify in one click.</p>
+
+<div class="disclaimer">
+<strong>Information only — not tax, legal, or accounting advice.</strong> This page summarizes public IRS sources for the common cases it describes and links every figure to those sources. It cannot know your full situation (estates, tax-exempt orgs, government payers, foreign payees, payment cards, state filings, and other special cases are out of scope). Confirm with the linked IRS pages or a qualified tax professional before you file or skip a filing.
+</div>
+
+<h2>What changed</h2>
+<div class="card">
+<h3>1. The reporting threshold: $600 → $2,000, already indexed again for 2027 payments</h3>
+<div class="quote">"For tax years beginning after 2025, the minimum threshold amount for reporting certain payments required to be reported on certain information returns and/or perform backup withholding on those payments increased to $2,000 and will be adjusted for inflation beginning in calendar year 2027. Previously, the threshold amount was $600." — <a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">Publication 1099 (2026), IRS.gov</a></div>
+<p>For payments made in calendar year <strong>2026</strong>, the threshold is <strong>$2,000</strong> <a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">[Pub. 1099]</a>. For payments made in calendar year <strong>2027</strong>, the IRS inflation adjustment sets it at <strong>$2,100</strong>: "For payments made in calendar year 2027, the reporting threshold for payments described in § 6041(a) is $2,100." — <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener">Rev. Proc. 2026-35, §3.52 (PDF)</a>, published in <a href="https://www.irs.gov/irb/2026-48_irb" target="_blank" rel="noopener">Internal Revenue Bulletin 2026-48</a>. The IRS's own plain-language page agrees: "For payments made before 2026, the reporting threshold is $600. For payments made in 2026, the reporting threshold is $2,000. For payments made after 2026, see Pub. 1099 for the inflation-adjusted reporting threshold." — <a href="https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return" target="_blank" rel="noopener">Am I required to file a Form 1099?, IRS.gov</a></p>
+<p class="fine">What it means in practice: a contractor you paid $900 in 2025 (no 1099 needed) and $900 in 2026 still doesn't cross the line — but $1,500 in 2026 (old rule: no form) now <em>does</em> require a 1099. And a $2,050 payment is a filing event in 2026 but not in 2027, when the line moves to $2,100.</p>
+</div>
+<div class="card">
+<h3>2. The filing pipe: FIRE is retired, IRIS is the only e-file door</h3>
+<div class="quote">"Beginning January 1, 2027, you must use Information Returns Intake System (IRIS) to electronically file information returns... You cannot use a TCC issued for FIRE to file through IRIS." — <a href="https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire" target="_blank" rel="noopener">FIRE system retirement notice, IRS.gov</a></div>
+<p>FIRE's last filing day was <strong>Nov. 19, 2026, 3 p.m. ET</strong> <a href="https://www.irs.gov/newsroom/irs-reminder-information-return-e-file-system-transitioning-to-a-new-platform" target="_blank" rel="noopener">[IR-2026-99, Aug. 24, 2026]</a>. For the 2027 filing season you file through IRIS. The <strong>IRIS Taxpayer Portal is free and web-based</strong> and lets you "e-file up to 100 returns at a time... manually or by .csv upload" <a href="https://www.irs.gov/newsroom/irs-reminder-information-return-e-file-system-transitioning-to-a-new-platform" target="_blank" rel="noopener">[IR-2026-99]</a>. You need an <strong>IRIS Transmitter Control Code (TCC)</strong> — a FIRE TCC does not carry over <a href="https://www.irs.gov/filing/e-file-information-returns-with-iris" target="_blank" rel="noopener">[E-file with IRIS, IRS.gov]</a>. Corrections to returns originally filed through FIRE also go through IRIS beginning January 2027 <a href="https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire" target="_blank" rel="noopener">[FIRE page]</a>.</p>
+<p class="fine">Separate from IRIS: if you file <strong>10 or more information returns in the year</strong> (all form types combined; corrected returns don't count toward the number), e-filing is mandatory. "If you are required to file 10 or more information returns during the year, you must e-file." — <a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">Pub. 1099</a></p>
+</div>
+
+<h2>The threshold checker</h2>
+<div id="checker">
+  <fieldset>
+    <legend>1. Which calendar year did the payments happen in?</legend>
+    <div class="radio-row"><label><input type="radio" name="year" value="2026" checked> 2026 payments — filed during the 2027 season (threshold $2,000)</label></div>
+    <div class="radio-row"><label><input type="radio" name="year" value="2027"> 2027 payments — filed during the 2028 season (threshold $2,100)</label></div>
+  </fieldset>
+  <fieldset>
+    <legend>2. The payment</legend>
+    <label for="amount">Total you paid this payee for the whole year ($)</label>
+    <input type="number" id="amount" min="0" step="1" placeholder="e.g. 2400">
+    <label for="ptype">What kind of payment?</label>
+    <select id="ptype">
+      <option value="nec">Services by someone who isn't your employee (contractors, freelancers, consultants — Form 1099-NEC box 1a)</option>
+      <option value="attorney">Fees to an attorney or law firm (Form 1099-NEC box 1a)</option>
+      <option value="misc">Other reportable payments — rents, prizes and awards, other income, medical/health care, crop insurance, §409A deferrals (Form 1099-MISC)</option>
+    </select>
+    <label for="precip">Who did you pay?</label>
+    <select id="precip">
+      <option value="person">An individual, sole proprietor, or partnership (incl. single-member LLC by default)</option>
+      <option value="corp">A C or S corporation (incl. LLC electing corporate treatment)</option>
+      <option value="attorneyfirm">An attorney or law firm (any entity type)</option>
+    </select>
+    <div class="radio-row" style="margin-top:8px"><label><input type="checkbox" id="backup"> You withheld federal income tax from this payee (backup withholding)</label></div>
+  </fieldset>
+  <fieldset>
+    <legend>3. Your season volume (optional, for the e-file rule)</legend>
+    <label for="total">Total information returns (all forms combined) you'll file for this year — corrected returns excluded</label>
+    <input type="number" id="total" min="0" step="1" placeholder="e.g. 12">
+  </fieldset>
+  <p><button id="go" style="font-size:1.05em;padding:8px 22px;cursor:pointer">Check</button></p>
+  <div id="result" aria-live="polite"></div>
+  <p class="fine">Fine print on thresholds: the $2,000/$2,100 line applies to the payment types listed above (and backup-withholding triggering). Some Form 1099-MISC payment types keep their own lower lines — $10 for royalties, $600 for gross proceeds paid to an attorney in connection with legal services (reported in box 10, not box 1a) and for fish purchased for resale. Form 1099-K (payment cards / third-party networks) still uses the separate "more than $20,000 in payments AND more than 200 transactions" test. Sources: <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">Instructions for Forms 1099-MISC and 1099-NEC</a>, <a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">Pub. 1099</a>.</p>
+</div>
+
+<h2>Deadlines for the 2027 filing season (2026 payments)</h2>
+<table>
+  <tr><th>What</th><th>Statutory date</th><th>Real date this season</th></tr>
+  <tr><td>Form 1099-NEC to IRS — paper or electronic</td><td>January 31 <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">[instr.]</a></td><td><strong>Mon, Feb 1, 2027</strong> — Jan 31 falls on a Sunday, so the due date moves to the next business day <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">[instr.]</a></td></tr>
+  <tr><td>1099-NEC / 1099-MISC copies to recipients</td><td>January 31 <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">[instr.]</a></td><td><strong>Mon, Feb 1, 2027</strong></td></tr>
+  <tr><td>Form 1099-MISC to IRS — paper</td><td>February 28 <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">[instr.]</a></td><td><strong>Mon, Mar 1, 2027</strong> — Feb 28 falls on a Sunday</td></tr>
+  <tr><td>Form 1099-MISC to IRS — electronic</td><td>March 31 <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">[instr.]</a></td><td><strong>Wed, Mar 31, 2027</strong> (no shift)</td></tr>
+</table>
+<p class="fine">The next-business-day rule comes from the instructions: "If any date shown falls on a Saturday, Sunday, or legal holiday in the District of Columbia or where the return is to be filed, the due date is the next business day." A D.C. legal holiday can move a date further; this table reflects weekends only. Looking ahead to payments made in 2027 (filed early 2028): Jan 31, 2028 is a Monday and Feb 28, 2028 is a Monday — no weekend shifts that season.</p>
+
+<h2>If you miss it: 2027 penalties, per form and per copy</h2>
+<table>
+  <tr><th>How late (returns due in 2027)</th><th>Per return</th><th>Per recipient statement</th><th>Max (small business)*</th><th>Max (all others)</th></tr>
+  <tr><td>Filed within 30 days after due date</td><td class="num">$60</td><td class="num">$60</td><td class="num">$244,500</td><td class="num">$698,500</td></tr>
+  <tr><td>31 days late through Aug 1</td><td class="num">$130</td><td class="num">$130</td><td class="num">$698,500</td><td class="num">$2,095,500</td></tr>
+  <tr><td>After Aug 1, or not filed at all</td><td class="num">$340</td><td class="num">$340</td><td class="num">$1,397,000</td><td class="num">$4,191,500</td></tr>
+  <tr><td>Intentional disregard</td><td class="num">$690</td><td class="num">$690</td><td class="num" colspan="2">no maximum</td></tr>
+</table>
+<p class="fine">* Small business = average annual gross receipts of $5,000,000 or less for the three most recent taxable years. Penalties under §§ 6721 and 6722 stack: the per-return and per-statement penalties are separate, so one late 1099-NEC is potentially two penalties. Source (table verbatim): <a href="https://www.irs.gov/payments/information-return-penalties" target="_blank" rel="noopener">Information return penalties, IRS.gov</a>.</p>
+
+<h2>Your IRIS move, in order</h2>
+<div class="card">
+<ol>
+<li><strong>Apply for an IRIS TCC now</strong> if you e-file at all — your FIRE TCC is dead for IRIS <a href="https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire" target="_blank" rel="noopener">[FIRE page]</a>.</li>
+<li><strong>Under 10 returns?</strong> The free IRIS Taxpayer Portal handles up to 100 returns per submission, keyed in manually or by CSV upload — no software purchase required <a href="https://www.irs.gov/newsroom/irs-reminder-information-return-e-file-system-transitioning-to-a-new-platform" target="_blank" rel="noopener">[IR-2026-99]</a>.</li>
+<li><strong>10 or more returns?</strong> E-filing is mandatory, so IRIS (portal or the A2A channel with software) is your path <a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">[Pub. 1099]</a> · <a href="https://www.irs.gov/filing/e-file-information-returns-with-iris" target="_blank" rel="noopener">[IRIS]</a>.</li>
+<li><strong>Filed through FIRE in past years and need a correction?</strong> That also goes through IRIS beginning January 2027 <a href="https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire" target="_blank" rel="noopener">[FIRE page]</a>.</li>
+</ol>
+</div>
+
+<h2>Every source, one list</h2>
+<ol class="fine">
+<li><a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">Publication 1099 (2026), General Instructions for Certain Information Returns</a> — $600→$2,000 change, 10-or-more e-file rule, 1099-K test</li>
+<li><a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">Instructions for Forms 1099-MISC and 1099-NEC (rev. 12/2026)</a> — $2,000 "at least" language, box 1a, Jan 31 / Feb 28 / Mar 31 dates, next-business-day rule</li>
+<li><a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener">Rev. Proc. 2026-35 (PDF)</a> — §3.52: $2,100 threshold for 2027 payments</li>
+<li><a href="https://www.irs.gov/irb/2026-48_irb" target="_blank" rel="noopener">Internal Revenue Bulletin 2026-48 (Nov 23, 2026)</a> — where Rev. Proc. 2026-35 is published</li>
+<li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return" target="_blank" rel="noopener">Am I required to file a Form 1099 or other information return?</a> — $600/2026/2027 threshold timeline</li>
+<li><a href="https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire" target="_blank" rel="noopener">Filing Information Returns Electronically (FIRE) — retirement notice</a></li>
+<li><a href="https://www.irs.gov/newsroom/irs-reminder-information-return-e-file-system-transitioning-to-a-new-platform" target="_blank" rel="noopener">IR-2026-99 (Aug 24, 2026) — FIRE last filing day, IRIS portal details</a></li>
+<li><a href="https://www.irs.gov/filing/e-file-information-returns-with-iris" target="_blank" rel="noopener">E-file information returns with IRIS</a></li>
+<li><a href="https://www.irs.gov/payments/information-return-penalties" target="_blank" rel="noopener">Information return penalties</a> — 2027 penalty table</li>
+</ol>
+
+<footer>
+Published by Cincinnatus Management LLC · 12060 Trotwood Dr, Austin, TX 78753-6967 · info@cincinnatusmanagement.com<br>
+Independent publication. Not affiliated with, endorsed by, or connected to the Internal Revenue Service or any e-filing software vendor. IRS page text is quoted in short citations with links and remains the property of its author. All figures above were read on live IRS.gov pages on Dec 6, 2026 (as of 2026-12-07 02:20 UTC); if a linked IRS page has since changed, the IRS page controls. This site collects no data — the checker runs entirely in your browser.
+</footer>
+
+<script>
+(function(){
+  var THRESH = { "2026": 2000, "2027": 2100 };
+  function $(id){ return document.getElementById(id); }
+  function shift(d){ // push Sat/Sun to Monday
+    while (d.getDay() === 0 || d.getDay() === 6) { d.setDate(d.getDate() + 1); }
+    return d;
+  }
+  function fmt(d){
+    var days=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return days[d.getDay()] + ", " + months[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+  }
+  function deadline(year, baseMonth, baseDay){ // statutory date in the filing season (year+1)
+    var d = new Date(year + 1, baseMonth - 1, baseDay);
+    var statutory = fmt(d);
+    var shifted = shift(new Date(year + 1, baseMonth - 1, baseDay));
+    if (shifted.getTime() !== d.getTime()) return { s: statutory, real: fmt(shifted), moved: true };
+    return { s: statutory, real: statutory, moved: false };
+  }
+  function money(n){ return "$" + n.toLocaleString("en-US"); }
+  $("go").addEventListener("click", function(){
+    var year = document.querySelector('input[name="year"]:checked').value;
+    var amount = parseFloat($("amount").value);
+    var ptype = $("ptype").value;
+    var precip = $("precip").value;
+    var backup = $("backup").checked;
+    var total = parseInt($("total").value, 10);
+    var res = $("result");
+    res.style.display = "block";
+    res.className = "";
+    if (isNaN(amount) || amount < 0) {
+      res.innerHTML = "<h3>Enter the total you paid this payee first.</h3>";
+      return;
+    }
+    var th = THRESH[year];
+    var out = [];
+    var required = false, form = "", why = "";
+    if (backup) {
+      required = true; form = (ptype === "misc" ? "Form 1099-MISC" : "Form 1099-NEC");
+      why = "you withheld federal income tax from this payee, so a form is required <em>regardless of the amount</em>.";
+    } else if (precip === "corp" && ptype !== "attorney" && ptype !== "misc") {
+      out.push("<strong>Generally not reportable.</strong> Payments to corporations are generally not reported on Form 1099. Watch the exceptions: medical and health care payments, payments to attorneys, and payments by federal executive agencies for services <em>are</em> still reportable — see the <a href=\"https://www.irs.gov/instructions/i1099mec\" target=\"_blank\" rel=\"noopener\">form instructions</a>.");
+    } else if (amount >= th) {
+      required = true;
+      form = (ptype === "misc" ? "Form 1099-MISC" : "Form 1099-NEC");
+      why = money(amount) + " meets or beats the " + money(th) + " reporting threshold for " + year + " payments.";
+    } else {
+      out.push("<strong>Below the threshold for now.</strong> " + money(amount) + " is under the " + money(th) + " line for " + year + " payments, so this payee alone generally doesn't trigger a 1099. Keep your records: other payments to the same payee later in the year count toward the same total, and a W-9 on file makes January painless.");
+    }
+    if (required) {
+      var dl = (form === "Form 1099-NEC")
+        ? deadline(parseInt(year,10), 1, 31)
+        : deadline(parseInt(year,10), 2, 28); // paper MISC; e-file is Mar 31
+      var html = "<h3>Yes — plan to file " + form + " for this payee.</h3><ul>";
+      html += "<li><strong>Why:</strong> " + why + "</li>";
+      if (form === "Form 1099-NEC") {
+        html += "<li><strong>To the IRS:</strong> statutory due date is Jan 31, " + (parseInt(year,10)+1) + " (paper or electronic). This season it lands on <strong>" + dl.real + "</strong>" + (dl.moved ? " — Jan 31 falls on a weekend, so the next-business-day rule moves it" : "") + ". <a href=\"https://www.irs.gov/instructions/i1099mec\" target=\"_blank\" rel=\"noopener\">Instructions</a></li>";
+        html += "<li><strong>To the payee:</strong> recipient copy by the same date.</li>";
+      } else {
+        var dlPaper = dl, dlE = deadline(parseInt(year,10), 3, 31);
+        html += "<li><strong>To the IRS on paper:</strong> statutory Feb 28, " + (parseInt(year,10)+1) + " → <strong>" + dlPaper.real + "</strong>" + (dlPaper.moved ? " (weekend shift)" : "") + ".</li>";
+        html += "<li><strong>To the IRS electronically:</strong> <strong>" + dlE.real + "</strong> (statutory Mar 31, no shift).</li>";
+        html += "<li><strong>To the payee:</strong> recipient copy by Jan 31, " + (parseInt(year,10)+1) + " (weekend rule applies the same way).</li>";
+      }
+      html += "<li><strong>How:</strong> through IRIS — the FIRE system retired after Nov 19, 2026. The IRIS Taxpayer Portal is free, up to 100 returns per submission. <a href=\"https://www.irs.gov/filing/e-file-information-returns-with-iris\" target=\"_blank\" rel=\"noopener\">E-file with IRIS</a></li>";
+      html += "</ul>";
+      out.push(html);
+    }
+    if (!isNaN(total) && total > 0) {
+      if (total >= 10) {
+        out.push("<p><strong>E-file is mandatory for you:</strong> " + total + " information returns (10 or more, all forms combined, corrections excluded) must be e-filed. <a href=\"https://www.irs.gov/publications/p1099\" target=\"_blank\" rel=\"noopener\">Pub. 1099</a></p>");
+      } else {
+        out.push("<p class=\"fine\">" + total + " returns: under the 10-return mandatory e-file line this year, but e-filing through the free IRIS portal is still the clean route.</p>");
+      }
+    }
+    out.push("<p class=\"fine\">Reminder: this checker covers the common threshold cases only — special situations (payment cards, attorney gross proceeds in box 10, royalties, estates, nonprofits, foreign payees) follow their own rules in the <a href=\"https://www.irs.gov/instructions/i1099mec\" target=\"_blank\" rel=\"noopener\">official instructions</a>. Information only, not tax advice.</p>");
+    res.innerHTML = out.join("");
+    res.className = required ? "ok" : "no";
+  });
+})();
+</script>
+</body>
+</html>
