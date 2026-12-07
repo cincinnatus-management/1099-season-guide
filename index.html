@@ -78,15 +78,15 @@
     <input type="number" id="amount" min="0" step="1" placeholder="e.g. 2400">
     <label for="ptype">What kind of payment?</label>
     <select id="ptype">
-      <option value="nec">Services by someone who isn't your employee (contractors, freelancers, consultants — Form 1099-NEC box 1a)</option>
-      <option value="attorney">Fees to an attorney or law firm (Form 1099-NEC box 1a)</option>
-      <option value="misc">Other reportable payments — rents, prizes and awards, other income, medical/health care, crop insurance, §409A deferrals (Form 1099-MISC)</option>
+      <option value="nec">Contractor / freelancer services (1099-NEC box 1a)</option>
+      <option value="attorney">Attorney or law-firm fees (1099-NEC box 1a)</option>
+      <option value="misc">Rents, prizes, medical, other income (1099-MISC)</option>
     </select>
     <label for="precip">Who did you pay?</label>
     <select id="precip">
-      <option value="person">An individual, sole proprietor, or partnership (incl. single-member LLC by default)</option>
-      <option value="corp">A C or S corporation (incl. LLC electing corporate treatment)</option>
-      <option value="attorneyfirm">An attorney or law firm (any entity type)</option>
+      <option value="person">Individual / sole proprietor / partnership</option>
+      <option value="corp">C or S corporation</option>
+      <option value="attorneyfirm">Any attorney or law firm</option>
     </select>
     <div class="radio-row" style="margin-top:8px"><label><input type="checkbox" id="backup"> You withheld federal income tax from this payee (backup withholding)</label></div>
   </fieldset>
